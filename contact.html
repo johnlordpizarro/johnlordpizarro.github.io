@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact, John Lord Pizarro</title>
+<meta name="description" content="Start a video project or talk about a job.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Contact, John Lord Pizarro">
+<meta property="og:description" content="Start a video project or talk about a job.">
+<meta property="og:url" content="https://johnlordpizarro.github.io/contact.html">
+<meta property="og:image" content="https://johnlordpizarro.github.io/media/stranded.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="index.html">John Lord Pizarro</a>
+  <nav aria-label="Main"><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+</header>
+<main class="wrap" id="main">
+<div class="contact">
+  <div><h1>Tell me about it</h1>
+    <p class="lead">Fill in what you know. The button opens your email app with everything written out, ready for you to send.</p>
+    <p class="mail"><a href="mailto:johnlord07061999@gmail.com">johnlord07061999@gmail.com</a></p>
+    <button type="button" class="btn" id="copy" data-email="johnlord07061999@gmail.com" hidden>Copy email</button><span class="copied" role="status"></span></div>
+  <form id="brief" action="mailto:johnlord07061999@gmail.com" method="post" enctype="text/plain">
+    <fieldset><legend>What is it?</legend>
+      <label class="pick"><input type="radio" name="Type" value="Video project" checked><span>A video project</span></label>
+      <label class="pick"><input type="radio" name="Type" value="Job"><span>A job</span></label></fieldset>
+    <label for="f-name">Your name</label><input id="f-name" name="Name" autocomplete="name" required>
+    <label for="f-about"><span data-for="Video project">What is the video about?</span><span data-for="Job" hidden>What is the role?</span></label><textarea id="f-about" name="About" rows="5" required></textarea>
+    <div data-for="Video project" class="pair">
+      <div><label for="f-where">Where will it be posted?</label><input id="f-where" name="Posted on" placeholder="TikTok, Instagram, YouTube"></div>
+      <div><label for="f-when">When do you need it?</label><input id="f-when" name="Needed by"></div>
+    </div>
+    <button class="btn main" type="submit">Write the email</button>
+  </form>
+</div>
+</main>
+<script src="site.js" defer></script>
+</body>
+</html>
