@@ -150,6 +150,11 @@ form .btn { justify-self: start; margin-top: 20px; }
   .filter button:not([aria-pressed="true"]):hover, .pick:hover input:not(:checked) + span { background: #333331; }
   .next:hover b { color: var(--hi); }
 }
+.more-drive { margin-top: 48px; }
+@media (min-width: 821px) and (max-width: 1100px) {
+  .reel-s:not(.reel-end) { grid-template-columns: minmax(0, 1fr) auto; }
+  .reel-side { display: none; }
+}
 @media (max-width: 820px) {
   body { font-size: 17px; }
   .reel-s:not(.reel-end) { display: block; padding: 0; }
