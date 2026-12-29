@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Contact, John Lord Pizarro</title>
 <meta name="description" content="Start a video project or talk about a job.">
-<meta name="robots" content="noindex">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Contact, John Lord Pizarro">
 <meta property="og:description" content="Start a video project or talk about a job.">
 <meta property="og:url" content="https://johnlordpizarro.github.io/contact.html">
-<meta property="og:image" content="https://johnlordpizarro.github.io/media/stranded.jpg">
+<meta property="og:image" content="https://johnlordpizarro.github.io/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://johnlordpizarro.github.io/contact.html">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
@@ -39,6 +39,8 @@
       <div><label for="f-when">When do you need it?</label><input id="f-when" name="Needed by"></div>
     </div>
     <button class="btn main" type="submit">Write the email</button>
+    <div class="fallback" id="fallback" role="status" hidden><p>Nothing opened? Send it another way.</p>
+      <div class="cta"><a class="btn" id="gmail" href="https://mail.google.com/" target="_blank" rel="noopener">Open in Gmail</a><button type="button" class="btn" id="copy-message">Copy the message</button></div></div>
   </form>
 </div>
 </main>
